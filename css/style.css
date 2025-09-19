@@ -1,0 +1,1337 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     background: #f9f9f9;
+   
+   
+}
+.home-header {
+    width: 100%;
+    height: 50px;
+    background-color:#e0d7cc;
+    background-color: rgba(156, 100, 48, 0.8);
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    
+}
+.home-links{
+    float: right;
+    margin-right: 40px ;
+    margin-top: -25px;
+
+}
+.home-links li{
+    display: inline-block;
+    color: white;
+    margin-left: 20px;
+ 
+    
+    
+   
+
+
+}
+
+        
+
+
+.home-links li {
+  position: relative;  /* عشان الخط يتثبت تحت الكلمة */
+  cursor: pointer;
+}
+
+.home-links li::after {
+  content: "";
+  position: absolute;
+  bottom: -3px;   /* المسافة تحت الكلمة */
+  left: 0;
+  width: 0;
+  height: 2px;   /* سمك الخط */
+  background-color: #77b8d6; /* لون الخط */
+  transition: width 0.3s ease;
+}
+
+.home-links li:hover::after {
+  width: 100%; /* يوصل لحد آخر الكلمة */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.nav-left {
+  
+  align-items: center;
+}
+
+.nav-left a {
+  color: rgb(255, 255, 255);
+  font-size: 25px;
+  margin-left: 30;
+  text-decoration: none;
+  position: relative;
+  top: 10; 
+ 
+  
+}
+
+.search-box {
+  display: flex;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 220px;
+  height: 30;
+ margin-top: -15px;
+ margin-left: 80px;
+
+
+  
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  padding: 5px 10px;
+  width: 130px;
+ 
+ 
+  
+}
+
+.search-box button {
+  border: none;
+  background: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.search-box i {
+  color: #0052cc;
+  position: relative;
+  right: 120;
+}
+
+
+
+.home-overlay {
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0,0.5);
+}
+
+.home {
+    width: 100%;
+    height: 100vh;
+    background-image: url(../images/background.jpg);
+    background-repeat: no-repeat;
+    /* background-attachment: fixed; */
+    background-size: cover;
+    background-position: center;
+
+}
+
+.content-home{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    text-align: center;
+}
+
+.content-home h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 56px ;
+    text-transform: uppercase;
+    color: rgb(255, 254, 254);
+    
+}
+.content-home p {
+    color: rgb(160, 158, 158);
+    word-spacing: 4px;
+    text-align: center;
+}
+  
+.btn-home {
+    padding: 15PX;
+    border-radius: 15PX  ;
+    margin-top: 10px;  
+}
+ .btn1-home {
+    background-color: #e9bf65; 
+    text-transform: capitalize;
+    font-size: 20px;
+    
+ }
+
+
+  .btn2-home {
+    background-color: #f0a153;
+    text-transform: capitalize;
+      font-size: 20px;
+      color: white;
+  }
+ .btn-home:hover{
+    opacity: 0.5;
+ }
+
+
+
+
+
+ /* سكشن 2 */
+
+ .welcome-container{
+    width: 100%;
+    height: 95vh;
+      background: #f9f9f9;
+    margin: auto;
+
+ }
+ .welcome-h1{
+    text-align: center;
+    padding: 60;
+    font-size: 45;
+    text-transform: capitalize;
+ }
+ .welcome-line {
+    background-color: #8B4513;
+    width: 100px;
+    height: 5px ;
+    margin: auto;
+    margin-top: -50;
+ }
+
+ .welcome-parent {
+    float: left;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+    position: relative;
+ }
+
+ .welcome-card {
+    border:1px solid #b69d4c;
+    border-radius: 10px;
+    float: left;
+    margin-top: 60;
+    margin-left: 75;
+    text-align: center;
+    padding: 10;
+    height: 190;
+    position: relative;
+ }
+
+
+
+
+.welcome-card::after{
+  position: absolute;
+  content: "";
+
+  width: 0;
+  height: 0;
+
+  top: 0;
+  left: 0;
+
+ background-color: rgba(192, 171, 147, 0.5);
+ opacity: 0;
+  
+
+}
+
+ .welcome-card:hover::after{
+  width: 100%;
+  height: 100%;
+  opacity: 0.5;
+  transition: 0.5s;
+ }
+
+
+.welcome-card:hover h3 {
+  color:#8B4513;
+}
+.welcome-card:hover p {
+  color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ .welcome-card i {
+  color: #0052cc;
+  margin-bottom: 15;
+  margin-top: 10px;
+  font-size: 20;
+ }
+ .welcome-card h3 {
+  margin-bottom: 15;
+
+ }
+.welcome-card p {
+  margin-bottom: 15px;
+  color: rgb(56, 55, 55);
+  position: relative;
+  top: 10;
+}
+.welcome-card a {
+    margin-bottom: 15px; 
+    text-decoration: none;
+    color:#8B4513;
+    position: relative;
+    top: 20;
+}
+
+/* سكشن 3 */
+
+.works-h1{
+    text-align: center;
+    padding: 20;
+    font-size: 45;
+    text-transform: capitalize;
+  }
+
+ .works-line {
+    background-color: #8b501d;
+    width: 100px;
+    height: 4px ;
+    margin: auto;
+    margin-top: -15;
+    margin-bottom: 40px;
+ }
+
+
+
+
+.works-container {
+  text-align: center;
+  margin-top: 40px;
+  width: 100%;
+  height: 100vh;
+  background-color: ;
+}
+
+.works-parent {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+  margin-left: 160px;
+   width: 80%;
+  height: 70%;
+  
+}
+
+.works-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  width: 300;
+  height: 200;
+  max-width: 0 10px;
+
+}
+
+.works-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+}
+
+/* الـ Overlay */
+.works-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(219, 182, 143, 0.5); /* بني شفاف */
+  color: #000000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.works-card:hover .works-overlay {
+  opacity: 1;
+}
+
+.works-overlay h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  
+}
+
+.works-overlay p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.works-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.works-icons i {
+  background: #fff;
+  color: #402214; /* بني */
+  padding: 8px;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.works-icons i:hover {
+  background: #402214;
+  color: #fff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .works-container{
+  width: 100%;
+  height: 100vh;
+  background-color: rgb(239, 245, 245);
+ 
+  
+}
+
+ .works-h1{
+    text-align: center;
+    padding: 20;
+    font-size: 45;
+    text-transform: capitalize;
+  }
+
+ .works-line {
+    background-color: #8B4513;
+    width: 100px;
+    height: 4px ;
+    margin: auto;
+    margin-top: -15;
+    margin-bottom: 40px;
+ }
+
+
+
+
+
+
+
+.works-parent{
+ width: 80%;
+ height: 70%;
+
+ margin-left: 170;
+  
+
+}
+
+.works-card{
+float: left;
+
+margin-bottom: 30px;
+margin: 15;
+border-radius: 15px;
+
+
+
+
+}
+.works-card img{
+  width: 300px;
+  height: 200px;
+  border-radius: 15px;
+   */
+
+
+}
+/* .card1{
+  
+} */
+
+
+
+
+
+/* سكشن 4 */
+.offer-container{
+   min-height: 100vh;
+   height: auto;
+   padding: 60px 0;
+   overflow: hidden;
+
+  background-color: rgb(226, 20, 20);
+
+}
+ .offer-h1{
+    text-align: center;
+    padding: 70;
+    
+    font-size: 45;
+    text-transform: capitalize;
+  }
+
+ .offer-line {
+    background-color: #8B4513;
+    width: 100px;
+    height: 4px ;
+    margin: auto;
+    margin-top: -60;
+    margin-bottom: 40px;
+ }
+ 
+.offer-parent{
+ width: 80%;
+ height: 70%;
+
+ margin-left: 170;
+  
+
+}
+.offer-card{
+float: left;
+border:1px solid #b69d4c;
+margin-bottom: 30px;
+margin: 15;
+border-radius: 15px;
+width: 300;
+height: 200;
+position: relative;
+
+}
+.offer-card i {
+  color: #0052cc;
+  font-size: 30;
+  padding: 15;
+}
+.offer-card h1 {
+text-align: center;
+margin-top:-45;
+}
+.offer-card p {
+
+  color: rgb(121, 121, 121);
+  margin-top: 20;
+  margin-left: 50;
+}
+
+.offer-card::after{
+  position: absolute;
+  content: "";
+
+  width: 0;
+  height: 0;
+
+  top: 0;
+  left: 0;
+
+ background-color:  rgba(192, 171, 147, 0.5);
+ opacity: 0;
+  
+
+}
+
+ .offer-card:hover::after{
+  width: 100%;
+  height: 100%;
+  opacity: 0.5;
+  transition: 0.5s;
+ }
+ .offer-card:hover h1{
+  color: rgb(124, 108, 17);
+ }
+.offer-card:hover p{
+  color: black;
+}
+
+
+
+/* سكشن5 */
+.why-container {
+  width: 100%;
+  height: 100vh;
+  background-color: rgb(255, 255, 255);
+
+}
+.why-h1 {
+    
+    margin-left: -50px;
+    padding: 50;
+    
+    font-size: 40;
+    text-transform: capitalize;
+}
+.why-line {
+  background-color: #8B4513;
+    width: 90px;
+    height: 4px ;
+    margin-left:10px ;
+    margin-top: -40px;
+  
+}
+.why-parent {
+  width: 80%;
+  height: 80%;
+  background-color: rgb(255, 255, 255);
+  margin: auto;
+  margin-top: 50;
+
+
+}
+.why-content {
+  
+}
+.why-points{
+  float: left;
+
+}
+.why-text{
+  display: block;
+ color: rgb(94, 94, 94);
+ margin-top: 35px;
+ margin-bottom: 20px;
+
+}
+.why-points p {
+ padding: 15px 0 ;
+  color: rgb(70, 68, 68);
+ 
+}
+.why-points p i {
+  color: #8B4513;
+
+}
+.why-image {
+  float: right;
+  margin-top: -100;
+  border-radius: 15px;
+}
+.why-image img {
+  border-radius: 20px;
+}
+
+.why-dots {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.dot {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin: 0 5px;
+  background-color: #ccc; 
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dot.active {
+  background-color: #8B4513; 
+}
+
+.dot:hover {
+  background-color: #8B4513; 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* سكشن 6 */
+.Section6-parent{
+  width: 100%;
+  height: 400;
+  background-image: url(../images/background-Section6.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+}
+.Section6-overlay {
+   width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0,0.5);
+
+}
+.Section6-content {
+  width: 140;
+  height: 150;
+  
+  float: left;
+  color: white;
+  margin-top: 12.5%;
+  margin-left: 160px;
+  text-align: center;
+}
+
+.Section6-content i {
+  font-size: 35px;
+  color: #025add;
+}
+
+.Section6-content h3{
+  font-size: 20;
+  padding: 15 0 0 0;
+
+
+}
+.Section6-content p{
+  font-size: 20;
+}
+
+/* سكشن7 */
+/* Section Container */
+.pricing-container {
+  text-align: center;
+  padding: 50px;
+  background: #f9f9f9;
+  width: 100%;
+  height: 100vh;
+}
+
+/* Title */
+.pricing-h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  text-transform: capitalize;
+}
+
+.pricing-line {
+  width: 80px;
+  height: 3px;
+  background: #8B4513; /* بني قهوة */
+  margin: 0 auto 30px;
+  border-radius: 2px;
+}
+
+/* Parent Cards Layout */
+.pricing-parent {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  
+}
+
+/* Single Card */
+.pricing-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+ position: relative;
+ z-index: 2;
+}
+
+
+/* Price */
+.price {
+  width: 120px;
+  height: 120px;
+  border: 2px solid #8B4513; /* بني */
+  border-radius: 50%;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;  /* يخلي السعر فوق وcup تحت */
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #5c3317;
+}
+
+.price span {
+  font-size: 14px;
+  color: #555555;
+  margin-top: 5px;
+}
+
+/* List */
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 41px;
+  text-align: left;
+}
+
+.pricing-card ul li {
+  margin: 20px 0;
+  position: relative;
+  padding-left: 20px;
+}
+
+.pricing-card ul li::before {
+  content: "✔";                          
+  color: #8B4513; /*                                      ؤؤؤؤؤؤؤؤؤؤؤؤؤؤؤ ررررررربني                                    شوف         */
+  position: absolute;
+  left: 0;
+}
+
+/* Button */
+.pricing-card button {
+  background: #8B4513; /* لون قهوة */
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+ .m {
+  margin-top: 20;
+
+}
+
+.pricing-card button:hover {
+  background: #5c3317;
+}
+
+ 
+.pricing-card::after{
+  position: absolute;
+  content: "";
+
+  width: 100%;
+  height: 0;
+
+  top: 0;
+  left: 0;
+
+ background-color:  rgba(192, 171, 147, 0.5);
+ opacity: 0;
+  z-index: -1;
+
+}
+
+.pricing-card:hover::after{
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+  transition: 0.5s;
+ 
+ }
+  
+
+/* سكشن 8 */
+/* Section Container */
+.team-container {
+  position: relative;
+  padding: 60px 20px;
+  background-image: url(../images/team.jpg);
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  text-align: center;
+  width: 100%;
+  height: 400px;
+}
+
+.team-overlay{
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+   background-color: rgba(0, 0, 0,0.5);
+   position: absolute;
+
+
+}
+
+/* Parent Layout */
+.team-parent {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap; /* يخليها ريسبونسيف على الموبايل */
+}
+
+/* Single Card */
+.team-card {
+  margin-left: 90;
+  
+  border-radius: 10px;
+  padding: 20px;
+  width: 500px;
+  height: 350px;
+ position: relative;
+ bottom: 40;
+  float: left;
+}
+
+
+
+/* Image Style */
+.team-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%; /* يخليها دايرة */
+ 
+  top: 130;
+  border: 3px solid #8B4513; /* بني كافيه */
+  position: relative;
+  right: 60;
+}
+
+/* Name */
+.team-card h1 {
+  margin: -30px 0 10px;
+  margin-left: 130px;
+  padding: 5px 0 0 0 ;
+  font-size: 30px;
+  color: #ffffff;
+  position: relative;
+  top: 70;
+
+}
+.omar {
+  color: #d33c3c;
+}
+
+/* Role */
+.team-card h3 {
+  margin: 5px 0 15px;
+   margin-left: 120px;
+  font-size: 16px;
+  color: #8B4513; /* لون مميز للوظيفة */
+  font-weight: 600;
+  position: relative;
+  top: 70;
+}
+
+/* Description */
+.team-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ffffff;
+  margin:120px 0 0 120px;
+ text-align: left;
+ 
+
+}
+
+/* سكشن9 */
+.ourteam-h1 {
+  text-align: center;
+  font-size: 40;
+  margin-top: 100px;
+}
+.ourteam-line {
+  width: 75;
+  height: 4;
+  background-color: #8B4513;
+  margin: auto;
+  margin-top: 10;
+}
+.ourteam-container {
+  width: 80%;
+  height: 400px;
+  
+  margin: auto;
+  margin-top: 50px;
+}
+
+
+
+
+
+.ourteam-card{
+  background-color: #d1cea4;
+  float: left;
+  width: 30%;
+  padding: 18px 14px;
+  text-align: center;
+  border-radius: 15px;
+  position: relative;
+  z-index: 2;
+}
+
+.ourteam-card::after{
+  position: absolute;
+  content: "";
+
+  width: 100%;
+  height: 0;
+
+  top: 0;
+  left: 0;
+
+ background-color:   rgba(219, 173, 120, 0.5);
+ opacity: 0;
+  z-index: -1;
+
+}
+
+.ourteam-card:hover::after{
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+  transition: 0.5s;
+ 
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+.ourteam-card-2{
+  margin: 0 5%;
+}
+.ourteam-img{
+  
+  width: 90%;
+  margin: auto;
+  position: relative;
+}
+.ourteam-img img {
+  width: 100%;
+
+}
+.ourteam-icons{
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background-color: rgba(0, 0, 0,0.7);
+  visibility: hidden;
+}
+.ourteam-card:hover  .ourteam-icons {
+  visibility: visible;
+
+}
+.ourteam-icons a {
+  display: block;
+  width: 40px;
+  height: 40px;
+  background-color: #1c60c5;
+  color: white;
+  margin-left: auto;               /*هاتي اقصي حدود الاب شمال  */
+}
+.ourteam-icons a i {        /* علشان الايكون ينزل تحت شويه و40 زي ارتفاع ا علشان يبقي في النص */
+  line-height: 40px;
+}
+.ourteam-info-title {
+  color: black;
+  margin: 10px 0;
+
+}
+.ourteam-info-p{
+  color: #a06e01;
+   margin: 10px 0 ;
+  text-transform: uppercase;
+  position: relative;
+  top: 10;
+}
+.ourteam-card:hover  .ourteam-info-title{
+ color: rgb(255, 255, 255);
+}
+.ourteam-card:hover  .ourteam-info-p {
+  color: #555555;
+}
+/* سكشن10 */
+.news-h1 {
+  text-align: center;
+  font-size: 40;
+  margin-top: 50px;
+}
+.news-line {
+  width: 75;
+  height: 4;
+  background-color:  #8B4513;
+  margin: auto;
+  margin-top: 10;
+}
+
+
+
+
+
+.news-parent {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 50px;
+  
+}
+
+.news-card {
+  width: 350px;
+  padding: 20px;
+  border: 1px solid #b69d4c;
+  border-radius: 10px;
+  text-align: center;
+  background: #fff;
+  position: relative;
+  z-index: 2;
+ 
+}
+.news-card::after{
+  position: absolute;
+  content: "";
+
+  width: 100%;
+  height: 0;
+
+  top: 0;
+  left: 0;
+
+ background-color:  rgba(192, 171, 147, 0.5);
+ opacity: 0;
+  z-index: -1;
+
+}
+
+.news-card:hover::after{
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+  transition: 0.5s;
+ 
+ }
+
+
+
+.news-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.news-icons {
+  margin: 15px 0;
+  font-size: 14px;
+  color: #1258c0;
+}
+.news-icons a {
+  color: #1258c0 !important;   /* يغلب أي لون تاني */
+  background: none !important; /* يشيل أي خلفية */
+  border: none !important;     /* يشيل البوردر */
+ 
+  display: inline-block;       /* أفضل من inline علشان الأيقونة تبقى متماسكة */
+  text-decoration: none;       /* يشيل أي خط تحت اللينك */
+}
+.news-icons a i {
+  font-size: 16p;
+}
+
+.news-icons span {
+  color: black;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  
+  
+
+}
+
+.news-card h3 {
+  font-size: 22px;         /* كبرنا الحجم */
+  color: #8B4513;          /* بني */
+  margin: 12px 0;
+  font-weight: bold;
+  text-transform: capitalize; /* يخلي اول حرف كبير */
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.news-card p {
+  font-size: 14;
+  color: #4b4a4a;
+  margin-bottom: 15px;
+  line-height: 1.5;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  
+}
+
+.news-card a {
+  display: inline-block;
+  color: #8B4513;
+  text-decoration: none;
+  font-weight: bold;
+  border: 1px solid #8B4513;
+  padding: 6px 14px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+.news-card img{
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  ba
+}
+
+.news-card a:hover {
+  background: #8B4513;
+  color: #fff;
+}
+
+
+.news-card:hover span,
+.news-card:hover h3,
+.news-card:hover p {
+  color: #1258c0; /* الأزرق */
+  transition: color 0.3s ease; /* حركة نعومة */
+}
+.news-card:hover h3 {
+  color: black
+}
+
+
+
+
+/* سكشن 11 */
+
+.end-container {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #d4c4ab;
+  clear: both;
+  height: 400px;
+  margin-top: 90px;
+}
+
+.footer-img {
+  width: 200px;
+  border-radius: 15px; /* زوايا ناعمة زي اللي في الصورة */
+  margin-bottom: 20px;
+}
+
+.end-icons {
+  margin: 20px 0;
+}
+
+.end-icons a {
+  display: inline-block;
+  margin: 0 0px;
+  width: 50px;
+  height: 50px;
+  background-color: #613416; /* بني غامق */
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 50px;
+  font-size: 20px;
+  padding: 15;
+ 
+}
+
+.end-icons a:hover {
+  background-color: #7b3f15; /* درجة أفتح عند الهوفر */
+}
+
+.end-container p {
+  color: #3a3838; /* نفس البني */
+  font-size: 20px;
+  margin-top: 10px;
+  margin: 20;
+}
